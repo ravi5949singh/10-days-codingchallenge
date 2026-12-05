@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/0143-reorder-list) |
 | [1021-remove-outermost-parentheses](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Simulation
 |  |
 | ------- |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Backtracking
 |  |
 | ------- |
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [0011-container-with-most-water](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/0011-container-with-most-water) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -444,4 +447,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/ravi5949singh/10-days-codingchallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
